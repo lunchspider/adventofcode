@@ -1,0 +1,5 @@
+(executables
+ (public_names day01 )
+ (names day01 )
+  (preprocess (pps ppx_sexp_conv ppx_jane ppx_hash))
+ (libraries core fmt re str batteries advent))
